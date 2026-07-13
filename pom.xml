@@ -5,7 +5,8 @@
   <parent>
     <groupId>org.jenkins-ci.plugins</groupId>
     <artifactId>plugin</artifactId>
-    <version>6.2208.vb_6798604237e</version>
+    <version>5.28</version>
+    <!-- update blocked by https://github.com/jenkinsci/plugin-pom/issues/1417 -->
   </parent>
 
   <artifactId>matrix-auth</artifactId>
